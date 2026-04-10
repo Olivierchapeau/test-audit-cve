@@ -2,7 +2,7 @@
   "name": "test-audit-cve",
   "version": "1.0.0",
   "dependencies": {
-    "express": "4.17.1",
+    "express": "4.22.0",
     "lodash": "4.17.19"
   }
 }
